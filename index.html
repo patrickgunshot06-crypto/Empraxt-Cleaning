@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empraxt & Co. | Premium Cleaning Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Empraxt & Co.</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <h1>Empraxt & Co. Cleaning Services</h1>
+        <h2>Spotless Spaces, Peaceful Minds.</h2>
+        <p>We provide premium, reliable commercial and residential cleaning services tailored to your schedule.</p>
+        <a href="#contact" class="btn-primary">Book a Cleaning Today</a>
+    </header>
+
+    <section class="services-section">
+        <h3 class="section-title">Our Cleaning Services</h3>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-house-chimney card-icon"></i>
+                <h4>Residential</h4>
+                <p>Deep cleaning for houses and apartments. We make your home feel brand new.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-building card-icon"></i>
+                <h4>Commercial</h4>
+                <p>Professional office and retail cleaning to keep your business pristine for clients.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-regular fa-star card-icon"></i>
+                <h4>Deep Clean</h4>
+                <p>Detailed, top-to-bottom sanitization for moving in, moving out, or seasonal refreshes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h3 class="section-title">Get a Free Quote</h3>
+        <p class="section-subtitle">Fill out the form below and our team will reach out within 2 hours.</p>
+        
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="service-type">Service Needed</label>
+                <select id="service-type">
+                    <option value="residential">Residential Cleaning</option>
+                    <option value="commercial">Commercial Cleaning</option>
+                    <option value="deep-clean">Deep Cleaning Service</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Special Instructions</label>
+                <textarea id="message" rows="4" placeholder="Tell us about your space..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Request Booking</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Empraxt & Co. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.querySelector('.contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const service = document.getElementById('service-type').options[document.getElementById('service-type').selectedIndex].text;
+            alert('Thank you, ' + name + '! Your quote request for ' + service + ' has been received. Our team will reach out within 2 hours.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
